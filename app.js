@@ -28,11 +28,11 @@
   // 리그 등급(누적 포인트 기준) — 낮은 순서부터
   const TIERS = [
     { name: "브론즈", icon: "🥉", min: 0, color: "#c8874f" },
-    { name: "실버", icon: "🥈", min: 200, color: "#b8c2d0" },
-    { name: "골드", icon: "🥇", min: 600, color: "#ffcf4d" },
-    { name: "플래티넘", icon: "💠", min: 1200, color: "#5ed3d3" },
-    { name: "다이아몬드", icon: "🔷", min: 2500, color: "#6aa8ff" },
-    { name: "마스터", icon: "👑", min: 5000, color: "#c77dff" },
+    { name: "실버", icon: "🥈", min: 400, color: "#b8c2d0" },
+    { name: "골드", icon: "🥇", min: 1200, color: "#ffcf4d" },
+    { name: "플래티넘", icon: "💠", min: 2400, color: "#5ed3d3" },
+    { name: "다이아몬드", icon: "🔷", min: 5000, color: "#6aa8ff" },
+    { name: "마스터", icon: "👑", min: 10000, color: "#c77dff" },
   ];
 
   // 벤치마크용 샘플 랭커(실제 사용자 아님 · 목표치 참고용)
